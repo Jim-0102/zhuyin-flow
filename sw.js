@@ -1,5 +1,5 @@
 /* 注音字流 service worker：離線可用，更新時自動換新版 */
-var CACHE = "zhuyin-flow-v2";
+var CACHE = "zhuyin-flow-v4";
 var CORE = [
   "/",
   "/index.html",
